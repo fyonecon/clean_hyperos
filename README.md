@@ -495,16 +495,22 @@ Google电话、Google短信、Google Photo、微信（Play版微信需要下载�
   - 方法二：在开发者模式同时打开的“USB调试、USB调试（安全模式）、无线调试”这3个按钮（详细请参考【第一章节的安装ADB环境】），就可以用adb install命令直接安装离线apk了。
 
 ### 2. 必备浏览器：
-- Firefox浏览器 添加ad扩展（国内IP不可用此功能）；
-- 三星浏览器 添加屏蔽广告扩展（在Google Play里下载扩展），如果无法安装，清除 浏览器 数据并重新设置。
+- 三星浏览器SamsungBrowser：添加屏蔽广告扩展（在Google Play里下载扩展），如果无法安装，清除 浏览器 数据并重新设置。
   国内环境如何安装三星浏览器插件：
+  - 下载三星浏览器：https://www.ddooo.com/softdown/149726.htm 
   - 在浏览器地址栏输入：internet://debug/
-  - 此时在点击浏览器设置，翻到最底下就会出现一个Debug settings选项，点击进去
+  - 此时在点击导航栏中的浏览器设置，翻到最底下就会出现一个Debug settings选项，点击进去
   - 找到选项：Feature variation test，点击进入 。点击Sales code选项，翻到最底下点击Other，输入：TGY，确认。 点击Country code选项，翻到最底下点击Other，输入：Hong Kong，确认。 点击Country iso code选项，翻到最底下点击Other，输入：HK，确认。
   - 关闭三星浏览器，去任务卡片中划掉它，其实就是重启一下。
   - 然后点击设置中的广告拦截，此时就可以点击下载拦截器了。如果下载不了（新版本需要在Google Play里面下载插件），就用直接安装广告拦截软件的APK的方法（Samsungbrowser V30.0.0 已验证）：
       - AdGuard for SamsungBrowser： https://github.com/fyonecon/clean_hyperos/releases/download/HyperOS3-20260428/AdGuard_samsung.browser_2.8.0.apk.7z （需要把“.7z”后缀直接删掉即可是对应.apk文件。）
       - ABP for SamsungBrowser：https://github.com/fyonecon/clean_hyperos/releases/download/HyperOS3-20260428/ABP_samsung.browser_2.5.7.apk.7z （需要把“.7z”后缀直接删掉即可是对应.apk文件。）
+
+- Chrome：铝系统AluminiumOS中提取的功能完整版本Chrome APK （⚠️此功能需要你验证，我只是在B站<  https://www.bilibili.com/video/BV1fQyyzHEwk/  >里面偶然看到了但没有验证过。）：
+  - 这个版本的Chrome APK 是 AluminiumOS 中提取的的 ARM64 版本的app，可以在安卓手机上安装，具备完整的桌面版Chrome的全部功能（Console调试、USB调试、安装CRX浏览器扩展 等），与普通版的安卓Chrome有区别。
+  - 下载：https://github.com/fyonecon/clean_hyperos/releases/download/v20260504/Chrome-AluminiumOS-SupprotBrowserExtensions-v158.0.8127.42.apk.7z （需要把“.7z”后缀直接删掉即可是对应.apk文件。）
+  - 常用地址： chrome://extensions/ 、 chrome://flags/ 、https://chromewebstore.google.com/category/extensions （需要将浏览器设置为Desktop才能正常使用） 、 chrome://settings/help 。
+  - 后续浏览器更新：请在Play商店中更新。
 
 ### 3.1 推荐几个安卓应用商店：
 - 应用汇（国内）：https://www.appchina.com
