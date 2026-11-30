@@ -1,7 +1,7 @@
 
 # <a id="no-0"></a>《小米手机系统优化对照表及注解》
 
-更新时间：2026-11-14（玩机细节补充版），适配HyperOS1、HyperOS2、HyperOS3 ，可能仅限国行版。PS，基于Android17的HyperOS4只能用disable和enable，因此此教程可能无法适应于OS4。
+更新时间：2026-11-30（玩机细节补充版），适配HyperOS1、HyperOS2、HyperOS3 ，可能仅限国行版。PS，基于Android17的HyperOS4只能用disable和enable，因此此教程可能无法适应于OS4。
 
 原创教程地址： https://github.com/fyonecon/clean_hyperos 。
 
