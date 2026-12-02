@@ -1,6 +1,5 @@
 adb shell pm uninstall --user 13 com.miui.qr.InfoApplication;
 adb shell pm uninstall --user 13 com.miui.qr;
-adb shell pm uninstall --user 13 com.android.browser;
 adb shell pm uninstall --user 13 com.miui.yellowpage;
 adb shell pm uninstall --user 13 com.miui.hybrid;
 adb shell pm uninstall --user 13 com.miui.analytics;
