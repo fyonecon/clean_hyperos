@@ -1,0 +1,101 @@
+adb shell pm uninstall --user 0 com.miui.qr.InfoApplication;
+adb shell pm uninstall --user 0 com.miui.qr;
+adb shell pm uninstall --user 0 com.android.browser;
+adb shell pm uninstall --user 0 com.miui.yellowpage;
+adb shell pm uninstall --user 0 com.miui.hybrid;
+adb shell pm uninstall --user 0 com.miui.analytics;
+adb shell pm uninstall --user 0 com.miui.systemAdSolution;
+adb shell pm uninstall --user 0 com.miui.guardprovider;
+adb shell pm uninstall --user 0 com.miui.bugreport;
+adb shell pm uninstall --user 0 com.miui.securityadd;
+adb shell pm uninstall --user 0 com.xiaomi.gamecenter.sdk.service;
+adb shell pm uninstall --user 0 com.xiaomi.gamecenter;
+adb shell pm uninstall --user 0 com.xiaomi.macro;
+adb shell pm uninstall --user 0 com.miui.misightservice;
+adb shell pm uninstall --user 0 com.xiaomi.security.onetrack;
+adb shell pm uninstall --user 0 com.mobiletools.systemhelper;
+adb shell pm uninstall --user 0 com.miui.dmregservice;
+adb shell pm uninstall --user 0 com.xiaomi.registration;
+adb shell pm uninstall --user 0 com.android.traceur;
+adb shell pm uninstall --user 0 com.xiaomi.joyose;
+adb shell pm uninstall --user 0 com.xiaomi.mtb;
+adb shell pm uninstall --user 0 com.miui.daemon;
+adb shell pm uninstall --user 0 com.miui.powerkeeper;
+
+
+adb shell pm uninstall --user 0 com.miui.miservice;
+adb shell pm uninstall --user 0 com.milink.service;
+adb shell pm uninstall --user 0 com.xiaomi.mi_connect_service;
+adb shell pm uninstall --user 0 com.miui.carlink;
+adb shell pm uninstall --user 0 com.xiaomi.ab;
+adb shell pm uninstall --user 0 com.miui.phrase;
+adb shell pm uninstall --user 0 com.miui.contentcatcher;
+adb shell pm uninstall --user 0 com.xiaomi.payment;
+adb shell pm uninstall --user 0 com.unionpay.tsmservice.mi;
+adb shell pm uninstall --user 0 com.tencent.soter.soterserver;
+adb shell pm uninstall --user 0 com.wapi.wapicertmanager;
+adb shell pm uninstall --user 0 com.miui.thirdappassistant;
+adb shell pm uninstall --user 0 com.android.adservices.api;
+adb shell pm uninstall --user 0 com.miui.mishare.connectivity;
+adb shell pm uninstall --user 0 com.android.healthconnect.controller;
+adb shell pm uninstall --user 0 com.google.android.configupdater;
+adb shell pm uninstall --user 0 com.miui.touchassistant;
+adb shell pm uninstall --user 0 com.miui.contentextension;
+adb shell pm uninstall --user 0 com.miui.accessibility;
+
+
+adb shell pm uninstall --user 0 com.miui.greenguard;
+adb shell pm uninstall --user 0 com.xiaomi.bluetooth;
+adb shell pm uninstall --user 0 com.xiaomi.digitalkey;
+adb shell pm uninstall --user 0 com.xiaomi.continuity.sdkapp;
+adb shell pm uninstall --user 0 com.miui.autoui.ext;
+adb shell pm uninstall --user 0 com.mi.AutoTest;
+adb shell pm uninstall --user 0 com.miui.tsmclient;
+adb shell pm uninstall --user 0 com.miui.wmsvc;
+adb shell pm uninstall --user 0 com.miui.nextpay;
+adb shell pm uninstall --user 0 com.xiaomi.finddevice;
+adb shell pm uninstall --user 0 com.lbe.security.miui;
+adb shell pm uninstall --user 0 com.xiaomi.xmsf;
+adb shell pm uninstall --user 0 com.xiaomi.xmsfkeeper;
+adb shell pm uninstall --user 0 com.miui.securitycore;
+adb shell pm uninstall --user 0 com.miui.core;
+adb shell pm uninstall --user 0 com.miui.core.internal.services;
+adb shell pm uninstall --user 0 com.miui.securitycenter.securitycenter_phone_overlay.config.overlay;
+
+
+adb shell pm uninstall --user 0 com.android.mms;
+adb shell pm uninstall --user 0 com.android.contacts;
+adb shell pm uninstall --user 0 com.android.updater;
+adb shell pm uninstall --user 0 com.android.quicksearchbox;
+adb shell pm uninstall --user 0 com.xiaomi.aicr;
+adb shell pm uninstall --user 0 com.xiaomi.aireco;
+adb shell pm uninstall --user 0 com.xiaomi.aiasst.vision;
+adb shell pm uninstall --user 0 om.xiaomi.scanner;
+adb shell pm uninstall --user 0 com.xiaomi.aiasst.service;
+adb shell pm uninstall --user 0 com.miui.cloudbackup;
+adb shell pm uninstall --user 0 com.miui.cloudservice
+adb shell pm uninstall --user 0 com.xiaomi.micloud.sdk;
+adb shell pm uninstall --user 0 com.miui.micloudsync;
+adb shell pm uninstall --user 0 com.miui.backup;
+adb shell pm uninstall --user 0 com.sohu.inputmethod.sogou.xiaomi;
+adb shell pm uninstall --user 0 com.xiaomi.minigame;
+adb shell pm uninstall --user 0 com.xiaomi.barrage;
+adb shell pm uninstall --user 0 com.xiaomi.xmsfkeeper;
+adb shell pm uninstall --user 0 com.miui.passwords;
+adb shell pm uninstall --user 0 com.miui.personalassistant;
+adb shell pm uninstall --user 0 com.android.fileexplorer;
+adb shell pm uninstall --user 0 com.android.DeviceAsWebcam;
+
+
+adb shell pm uninstall --user 0 com.xiaomi.market;
+adb shell pm uninstall --user 0 com.android.camera;
+adb shell pm uninstall --user 0 com.xiaomi.cameramind;
+adb shell pm uninstall --user 0 com.miui.voiceassist;
+adb shell pm uninstall --user 0 com.miui.voicetrigger;
+adb shell pm uninstall --user 0 com.xiaomi.aiservice;
+adb shell pm uninstall --user 0 com.android.inputdevices;
+adb shell pm uninstall --user 0 com.xiaomi.touchservice;
+adb shell pm uninstall --user 0 com.miui.uireporter;
+adb shell pm uninstall --user 0 com.miui.extraphoto;
+
+

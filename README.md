@@ -1,7 +1,7 @@
 
 # <a id="no-0"></a>《小米手机系统优化对照表及注解》
 
-更新时间：2026-11-30（玩机细节补充版），适配HyperOS1、HyperOS2、HyperOS3 ，可能仅限国行版。PS，基于Android17的HyperOS4只能用disable和enable，因此此教程可能无法适应于OS4。
+更新时间：2026-12-02（玩机细节补充版），适配HyperOS1、HyperOS2、HyperOS3 ，可能仅限国行版。PS，基于Android17的HyperOS4只能用disable和enable，因此此教程可能无法适应于OS4。
 
 原创教程地址： https://github.com/fyonecon/clean_hyperos 。
 
@@ -383,11 +383,20 @@ adb shell pm uninstall --user 0 com.mi.AutoTest #售后测试
 
 #adb shell pm uninstall --user 0 com.miui.nextpay #卡包网页组件（小米钱包、NFC管理等）
 
-#############adb shell pm uninstall --user 0 com.xiaomi.camera 相机
+#############adb shell pm uninstall --user 0 com.xiaomi.camera #相机
 
-#############adb shell pm uninstall --user 0 com.xiaomi.cameramind 相机图片后台合成任务
+#############adb shell pm uninstall --user 0 com.xiaomi.cameramind #相机图片后台合成任务
 
-#############adb shell pm uninstall --user 0 com.xiaomi.finddevice 小米查找设备（需要3项开发者权限开启）
+#############adb shell pm uninstall --user 0 com.xiaomi.finddevice #小米查找设备（需要3项开发者权限开启）
+
+adb shell pm uninstall --user 0 com.android.DeviceAsWebcam #网络摄像头服务
+
+#adb shell pm uninstall --user 0 com.xiaomi.touchservice #触摸服务，但可能也与广告有关
+
+adb shell pm uninstall --user 0 com.miui.uireporter #UI遥测
+
+adb shell pm uninstall --user 0 com.android.inputdevices #设置里的搜索的关键词收集
+
 
 ```
 
@@ -440,6 +449,8 @@ adb shell pm uninstall --user 0 com.android.quicksearchbox #桌面搜索
 #############adb shell pm uninstall --user 0 com.miui.voicetrigger #语音唤醒小爱
 
 #############adb shell pm uninstall --user 0 com.miui.voiceassist #小爱同学、超级小爱
+
+#adb shell pm uninstall --user 0 com.xiaomi.aiservice #小爱AI版（OS3有）
 
 adb shell pm uninstall --user 0 com.xiaomi.aicr #MiAI引擎、澎湃AI引擎
 
@@ -506,7 +517,7 @@ Google电话、Google短信、Google Photo、微信（Play版微信需要下载�
       - AdGuard for SamsungBrowser： https://github.com/fyonecon/clean_hyperos/releases/download/HyperOS3-20260428/AdGuard_samsung.browser_2.8.0.apk.7z （需要把“.7z”后缀直接删掉即可是对应.apk文件。）
       - ABP for SamsungBrowser：https://github.com/fyonecon/clean_hyperos/releases/download/HyperOS3-20260428/ABP_samsung.browser_2.5.7.apk.7z （需要把“.7z”后缀直接删掉即可是对应.apk文件。）
 
-- Chrome：铝系统AluminiumOS中提取的功能完整版本Chrome APK （⚠️此功能需要你验证，我只是在B站<  https://www.bilibili.com/video/BV1fQyyzHEwk/  >里面偶然看到了但没有验证过。）：
+- Chrome：铝系统AluminiumOS中提取的功能完整版本Chrome APK （信息援引 https://www.bilibili.com/video/BV1fQyyzHEwk/ ）：
   - 这个版本的Chrome APK 是 AluminiumOS 中提取的的 ARM64 版本的app，可以在安卓手机上安装，具备完整的桌面版Chrome的全部功能（Console调试、USB调试、安装CRX浏览器扩展 等），与普通版的安卓Chrome有区别。
   - 下载：https://github.com/fyonecon/clean_hyperos/releases/download/v20260504/Chrome-AluminiumOS-SupprotBrowserExtensions-v158.0.8127.42.apk.7z （需要把“.7z”后缀直接删掉即可是对应.apk文件。）
   - 常用地址： chrome://extensions/ 、 chrome://flags/ 、https://chromewebstore.google.com/category/extensions （需要将浏览器设置为Desktop才能正常使用） 、 chrome://settings/help 。
@@ -744,7 +755,7 @@ adb push ../android_backup/OS/RedmiNote14Pro-CN-malachite-ota_full-OS2.0.10.0.VO
 > 要安全无隐私，要功能不完整。
 
 关于优化后不使用手机、不联网、不安装app情况下怎么还是很费电：
-> 如果你觉得费电可以直接关机，毕竟太底层的“Google心跳”、“小米心跳”太多了而且管不住。
+> 如果你觉得费电可以直接关机。
 
 
 ------
