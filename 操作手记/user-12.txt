@@ -81,7 +81,6 @@ adb shell pm uninstall --user 12 com.xiaomi.barrage;
 adb shell pm uninstall --user 12 com.xiaomi.xmsfkeeper;
 adb shell pm uninstall --user 12 com.miui.passwords;
 adb shell pm uninstall --user 12 com.miui.personalassistant;
-adb shell pm uninstall --user 12 com.android.fileexplorer;
 adb shell pm uninstall --user 12 com.android.DeviceAsWebcam;
 
 
@@ -103,3 +102,6 @@ adb shell pm uninstall --user 12 com.miui.securitycenter;
 adb shell pm uninstall --user 12 com.lbe.security.miui;
 
 
+# 导入文件用
+#adb shell pm uninstall --user 12 com.android.fileexplorer;
+#adb shell pm uninstall --user 12 com.android.browser;

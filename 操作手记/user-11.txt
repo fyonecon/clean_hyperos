@@ -1,6 +1,5 @@
 adb shell pm uninstall --user 11 com.miui.qr.InfoApplication;
 adb shell pm uninstall --user 11 com.miui.qr;
-adb shell pm uninstall --user 11 com.android.browser;
 adb shell pm uninstall --user 11 com.miui.yellowpage;
 adb shell pm uninstall --user 11 com.miui.hybrid;
 adb shell pm uninstall --user 11 com.miui.analytics;
@@ -81,7 +80,6 @@ adb shell pm uninstall --user 11 com.xiaomi.barrage;
 adb shell pm uninstall --user 11 com.xiaomi.xmsfkeeper;
 adb shell pm uninstall --user 11 com.miui.passwords;
 adb shell pm uninstall --user 11 com.miui.personalassistant;
-adb shell pm uninstall --user 11 com.android.fileexplorer;
 adb shell pm uninstall --user 11 com.android.DeviceAsWebcam;
 
 
@@ -103,3 +101,6 @@ adb shell pm uninstall --user 11 com.miui.securitycenter;
 adb shell pm uninstall --user 11 com.lbe.security.miui;
 
 
+# 导入文件用
+#adb shell pm uninstall --user 11 com.android.fileexplorer;
+#adb shell pm uninstall --user 11 com.android.browser;
