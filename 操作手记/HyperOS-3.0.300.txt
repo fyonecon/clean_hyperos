@@ -19,7 +19,6 @@ adb shell pm list packages
 
 adb shell pm uninstall --user 12 com.miui.qr.InfoApplication;
 adb shell pm uninstall --user 12 com.miui.qr;
-adb shell pm uninstall --user 12 com.android.browser;
 adb shell pm uninstall --user 12 com.miui.yellowpage;
 adb shell pm uninstall --user 12 com.miui.hybrid;
 adb shell pm uninstall --user 12 com.miui.analytics;
@@ -121,9 +120,11 @@ adb shell pm uninstall --user 12 com.xiaomi.finddevice;
 adb shell pm uninstall --user 12 com.miui.gallery;
 
 adb shell pm uninstall --user 12 com.xiaomi.account;
-adb shell pm uninstall --user 12 com.android.providers.downloads;
 adb shell pm uninstall --user 12 com.miui.securitycenter;
 adb shell pm uninstall --user 12 com.lbe.security.miui;
+
+adb shell pm uninstall --user 12 com.android.browser;
+adb shell pm uninstall --user 12 com.android.providers.downloads;
 adb shell pm uninstall --user 12 com.android.fileexplorer;
 
 
