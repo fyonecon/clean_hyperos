@@ -2,6 +2,9 @@
 一直断网，打开飞行模式
 
 ️可用[adb shell am get-current-user]查看当前用户标号。
+
+adb shell pm list users
+
 ============================
 
 adb push "D:\AndroidAPK-202612.zip" /sdcard/Documents/

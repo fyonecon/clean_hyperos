@@ -96,11 +96,11 @@ adb shell pm uninstall --user 11 com.miui.extraphoto;
 
 
 adb shell pm uninstall --user 11 com.xiaomi.account;
-adb shell pm uninstall --user 11 com.android.providers.downloads;
 adb shell pm uninstall --user 11 com.miui.securitycenter;
 adb shell pm uninstall --user 11 com.lbe.security.miui;
 
 
 # 导入文件用
+#adb shell pm uninstall --user 11 com.android.providers.downloads;
 #adb shell pm uninstall --user 11 com.android.fileexplorer;
 #adb shell pm uninstall --user 11 com.android.browser;
