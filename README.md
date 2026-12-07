@@ -629,7 +629,15 @@ https://github.com/fyonecon/clean_hyperos/releases/download/HyperOS3-20260428/Ap
 - 接收消息不需要代理网络也能接收，保证“省电策略”会不要杀掉 GMS 后台，Google Play 和 对应App 都要加入到“不限制后台”。
 - 如果注册了FCM的app消息推送出现不及时的情况，锁屏10s+再解锁屏幕一次就好了，或者打开对应app并挂在后台就好了。
 
-### 11. 利用“VPN DNS”来自定义App联网规则（屏蔽广告、阻断联网、添加机场）：
+### 11. 设置手机DNS：
+我发现在安卓里面访问某些https网址会被篡改ssl证书然后定向到假网站，改了 本机DNS 或 浏览器DNS 就好了。Safari倒不会被在篡改ssl证书的情况下被定向到假网站，很强。
+
+常用DNS：1.1.1.1 、8.8.4.4 、119.29.29.29（国内专用）
+
+- 在手机系统中设置：设置-更多链接-私有DNS-选择“自动”（"自动"里面的DNS实际上是Cloudflare和Google的）
+- 在浏览器中设置：（略）
+
+### 12. 利用“VPN DNS”来自定义App联网规则（屏蔽广告、阻断联网、添加机场）：
 
 下载BlockADs（开源+免费）：https://blockads.pwhs.app 。
 
